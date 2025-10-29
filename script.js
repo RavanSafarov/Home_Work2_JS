@@ -8,6 +8,13 @@ bodyPhoto.addEventListener('click', (e) => {
 
 addPhoto.addEventListener('click', (e) => {
     const ask = prompt("Write the URL of photo!")
-    newPhoto.src = ask;
+    if(ask != null)
+    {
+        newPhoto.src = ask;
+    }
+    else
+    {
+        alert("Please enter a valid URL of photo!")
+    }
 })
 
