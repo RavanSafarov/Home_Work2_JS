@@ -3,7 +3,14 @@ const addPhoto = document.getElementById('addPhoto')
 const newPhoto = document.getElementById('newPhoto')
 bodyPhoto.addEventListener('click', (e) => {
     const element = e.target
-    element.style.width = "500px"
+    if (element.style.width == "500px")
+    {
+        element.style.width = "200px"
+    }
+    else
+    {
+        element.style.width = "500px"
+    }
 })
 
 addPhoto.addEventListener('click', (e) => {
